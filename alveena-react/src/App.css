@@ -1,0 +1,25 @@
+
+*{
+  padding: 0;margin: 0;box-sizing: border-box;
+}
+
+body {
+  background-color: palevioletred;
+}
+.pricing{
+  width: 100%;
+  padding: 20px 20px;
+  border: 2px solid blue;
+}
+.Pricingcard{
+  font-size: small;
+  color: black;
+}
+.Pricingcontainer{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+
+
